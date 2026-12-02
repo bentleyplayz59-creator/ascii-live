@@ -18,6 +18,7 @@ var neonRiftFrames = []string{
               '-.            .-'
                   '---..---'
        *                         .
+       N E O N   R I F T
 	` + "\033[0m",
 	"\033[95m" + `
             *       .       .
@@ -33,6 +34,7 @@ var neonRiftFrames = []string{
           '-.   '------'   .-'
               '---....---'
     .                              *
+       N E O N   R I F T
 	` + "\033[0m",
 	"\033[94m" + `
        .             * 
@@ -48,6 +50,7 @@ var neonRiftFrames = []string{
              '-.   '----'   .-'
                  '---..---'
              *                 .
+       N E O N   R I F T
 	` + "\033[0m",
 	"\033[96m" + `
     *                  .
@@ -63,6 +66,7 @@ var neonRiftFrames = []string{
           '-.   '------'   .-'
               '---....---'
                        *
+       N E O N   R I F T
 	` + "\033[0m",
 	"\033[95m" + `
        .       * 
@@ -78,6 +82,7 @@ var neonRiftFrames = []string{
              '-.   '----'   .-'
                  '---..---'
    .
+       N E O N   R I F T
 	` + "\033[0m",
 	"\033[94m" + `
                 .              *
@@ -93,6 +98,7 @@ var neonRiftFrames = []string{
           '-.   '------'   .-'
               '---....---'
      *
+       N E O N   R I F T
 	` + "\033[0m",
 	"\033[96m" + `
       *                .
@@ -108,6 +114,7 @@ var neonRiftFrames = []string{
              '-.   '----'   .-'
                  '---..---'
              .
+       N E O N   R I F T
 	` + "\033[0m",
 	"\033[95m" + `
    .                         *
@@ -123,5 +130,6 @@ var neonRiftFrames = []string{
           '-.   '------'   .-'
               '---....---'
              *
+       N E O N   R I F T
 	` + "\033[0m",
 }
